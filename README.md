@@ -1,4 +1,4 @@
-# Ultimate Linux Guide
+# Linux Fundamentals
 
 Following topics are covered as part of the course and documentation.
 
